@@ -1,0 +1,17 @@
+{
+  "id": 1234,
+  "category":
+  {
+  "id": 1234,
+  "name": "#(name)"
+  },
+   "name": "doggie",
+  "photoUrls": ["string"],
+"tags": [
+  {
+   "id": 1234,
+   "name": "#(name)"
+  }
+ ],
+  "status": "#(status)"
+ }

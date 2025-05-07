@@ -1,0 +1,99 @@
+23:13:23.172 [main] INFO  bdd.RunnerAddGet - Ejecución API casos ADD-GET RETO RAQUEL IZA
+23:13:24.044 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+23:13:25.494 [pool-1-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/pet/777
+1 > Accept: application/json
+1 > 'Content-Type': application/json
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+23:13:25.494 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > Accept: application/json
+1 > 'Content-Type': application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 150
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{"id":"777","category":{"id":"777","name":"string"},"name":"doggie","photoUrls":["string"],"tags":[{"id":"777","name":"string"}],"status":"available"}
+
+23:13:26.380 [pool-1-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 885
+1 < 200
+1 < Date: Wed, 07 May 2025 04:13:25 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":777,"category":{"id":777,"name":"string"},"name":"doggie","photoUrls":["string"],"tags":[{"id":777,"name":"string"}],"status":"available"}
+
+23:13:26.380 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 879
+1 < 200
+1 < Date: Wed, 07 May 2025 04:13:25 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":777,"category":{"id":777,"name":"string"},"name":"doggie","photoUrls":["string"],"tags":[{"id":777,"name":"string"}],"status":"available"}
+
+23:13:27.290 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 1 (0 remaining) classpath:bdd/product/PetStoreAdd-Get.feature
+23:15:28.752 [main] INFO  bdd.RunnerAddGet - Ejecución API casos ADD-GET RETO RAQUEL IZA
+23:15:29.543 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+23:15:29.557 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1746591329546
+23:15:31.001 [pool-1-thread-2] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/pet/777
+1 > Accept: application/json
+1 > 'Content-Type': application/json
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+23:15:31.001 [pool-1-thread-1] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > Accept: application/json
+1 > 'Content-Type': application/json
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 150
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.13 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{"id":"777","category":{"id":"777","name":"string"},"name":"doggie","photoUrls":["string"],"tags":[{"id":"777","name":"string"}],"status":"available"}
+
+23:15:32.784 [pool-1-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1782
+1 < 200
+1 < Date: Wed, 07 May 2025 04:15:31 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":777,"category":{"id":777,"name":"string"},"name":"doggie","photoUrls":["string"],"tags":[{"id":777,"name":"string"}],"status":"available"}
+
+23:15:32.784 [pool-1-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1782
+1 < 200
+1 < Date: Wed, 07 May 2025 04:15:31 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":777,"category":{"id":777,"name":"string"},"name":"doggie","photoUrls":["string"],"tags":[{"id":777,"name":"string"}],"status":"available"}
+
+23:15:33.649 [pool-2-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 1 (0 remaining) classpath:bdd/product/PetStoreAdd-Get.feature

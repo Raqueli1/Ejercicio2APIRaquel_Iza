@@ -1,0 +1,25 @@
+- Los casos de prueba se ejecutaron exitosamente, validando el flujo de operaciones (POST, GET, PUT)
+- Automatizar casos con Karate antes de ejecutar pruebas funcionales permite identificar errores en las API de forma temprana,evitando que problemas en la comunicación entre servicios afecten las pruebas funcionales.
+- La API PetStore respondió conforme a lo esperado, no genero errores por lo tanto se puede concluir que los endpoints funcionan no tienen errores.
+
+Detalle de los casos
+1. Añadir una mascota (POST).
+•	Endpoint: https://petstore.swagger.io/v2/pet
+•	Método: POST
+•	Resultado: La mascota fue creada exitosamente (código 200), verifica que el response retorne name y status.
+2. Consultar mascota por ID (GET).
+•	Endpoint: https://petstore.swagger.io/v2/pet/<id> donde <id> corresponde al id anterior de la mascota creada.
+•	Método: GET
+•	Resultado: La respuesta coincidió con los datos enviados en el POST inicial se realiza el assert con el status.
+
+3. Actualizar mascota (PUT).
+•	Endpoint: https://petstore.swagger.io/v2/pet
+•	Método: PUT
+•	Resultado: La respuesta confirmó la actualización (código 200).
+
+4. Consultar mascota por estado (GET).
+•	Endpoint: https://petstore.swagger.io/v2/pet/findByStatus?status=sold
+•	Método: GET
+•	Resultado: Retorna todas las mascotas con el estatus sold.
+
+
