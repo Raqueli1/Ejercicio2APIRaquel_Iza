@@ -39,8 +39,8 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
       <img src="karate-labs-logo-ring.svg" alt="Karate Labs"/>
     </a>
     <div class="nav-count">
-      <div id="nav-pass" class="bg-success">2</div>
-      <div id="nav-fail" class="bg-danger">0</div>
+      <div id="nav-pass" class="bg-success">0</div>
+      <div id="nav-fail" class="bg-danger">2</div>
     </div>
   </div>
   <div id="nav-env">
@@ -50,15 +50,15 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
     <div>Scenarios</div>
   </div>
   <div id="nav-date">
-    <div>2025-05-06 11:15:32 p. m.</div>
+    <div>2025-09-26 11:33:35 a. m.</div>
   </div>
 </div>
 
         <div class="nav-container">
-          <div class="nav-item passed">
+          <div class="nav-item failed">
             <a href="#[1.1:19]"><span>[1.1:19]</span> <span>Añadir una mascota a la tienda - 1</span></a>
           </div>
-          <div class="nav-item passed">
+          <div class="nav-item failed">
             <a href="#[2.1:28]"><span>[2.1:28]</span> <span>Consultar la mascota ingresada previamente (Búsqueda por id ) -1</span></a>
           </div>
         </div>
@@ -84,8 +84,8 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
                 <span></span>
               </div>
             </div>
-            <div class="scenario-time passed">
-              <span>ms:</span>&nbsp;<span>2125</span>
+            <div class="scenario-time failed">
+              <span>ms:</span>&nbsp;<span>1268</span>
             </div>
           </div>
           <div class="step-row">
@@ -136,7 +136,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
         <span>*</span>&nbsp;<span>def body =  read (&#39;classpath:resources/json/auth/bodyAdd1.json&#39;)</span>
       </div>
     </div>
-    <div class="time-cell passed">28</div>
+    <div class="time-cell passed">25</div>
   </div>
 
    
@@ -220,7 +220,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
         <span>Given</span>&nbsp;<span>path  &#39;/v2/pet&#39;</span>
       </div>
     </div>
-    <div class="time-cell passed">0</div>
+    <div class="time-cell passed">1</div>
   </div>
 
    
@@ -276,7 +276,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
         <span>When</span>&nbsp;<span>method post</span>
       </div>
     </div>
-    <div class="time-cell passed">2072</div>
+    <div class="time-cell passed">1214</div>
   </div>
 
    
@@ -285,21 +285,21 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   
 
-  <div class="preformatted" data-parent="1.14">23:15:31.001 request:
+  <div class="preformatted" data-parent="1.14">11:33:34.254 request:
 1 &gt; POST https://petstore.swagger.io/v2/pet
 1 &gt; Accept: application/json
 1 &gt; &#39;Content-Type&#39;: application/json
 1 &gt; Content-Type: application/json; charset=UTF-8
-1 &gt; Content-Length: 150
+1 &gt; Content-Length: 153
 1 &gt; Host: petstore.swagger.io
 1 &gt; Connection: Keep-Alive
 1 &gt; User-Agent: Apache-HttpClient/4.5.13 (Java/21.0.6)
 1 &gt; Accept-Encoding: gzip,deflate
-{&quot;id&quot;:&quot;777&quot;,&quot;category&quot;:{&quot;id&quot;:&quot;777&quot;,&quot;name&quot;:&quot;string&quot;},&quot;name&quot;:&quot;doggie&quot;,&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:&quot;777&quot;,&quot;name&quot;:&quot;string&quot;}],&quot;status&quot;:&quot;available&quot;}
+{&quot;id&quot;:&quot;7777&quot;,&quot;category&quot;:{&quot;id&quot;:&quot;7777&quot;,&quot;name&quot;:&quot;string&quot;},&quot;name&quot;:&quot;prueba&quot;,&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:&quot;7777&quot;,&quot;name&quot;:&quot;string&quot;}],&quot;status&quot;:&quot;available&quot;}
 
-23:15:32.785 response time in milliseconds: 1782
+11:33:35.080 response time in milliseconds: 822
 1 &lt; 200
-1 &lt; Date: Wed, 07 May 2025 04:15:31 GMT
+1 &lt; Date: Fri, 26 Sep 2025 16:33:33 GMT
 1 &lt; Content-Type: application/json
 1 &lt; Transfer-Encoding: chunked
 1 &lt; Connection: keep-alive
@@ -307,7 +307,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 1 &lt; Access-Control-Allow-Methods: GET, POST, DELETE, PUT
 1 &lt; Access-Control-Allow-Headers: Content-Type, api_key, Authorization
 1 &lt; Server: Jetty(9.2.9.v20150224)
-{&quot;id&quot;:777,&quot;category&quot;:{&quot;id&quot;:777,&quot;name&quot;:&quot;string&quot;},&quot;name&quot;:&quot;doggie&quot;,&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:777,&quot;name&quot;:&quot;string&quot;}],&quot;status&quot;:&quot;available&quot;}
+{&quot;id&quot;:7777,&quot;category&quot;:{&quot;id&quot;:7777,&quot;name&quot;:&quot;string&quot;},&quot;name&quot;:&quot;prueba&quot;,&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:7777,&quot;name&quot;:&quot;string&quot;}],&quot;status&quot;:&quot;available&quot;}
 
 </div>   
 
@@ -328,7 +328,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
         <span>Then</span>&nbsp;<span>status 200</span>
       </div>
     </div>
-    <div class="time-cell passed">5</div>
+    <div class="time-cell passed">8</div>
   </div>
 
    
@@ -350,13 +350,13 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   <div class="step-row">
     <div class="step-container" id="1.16">
-      <div class="step-ref passed">16</div>
+      <div class="step-ref failed">16</div>
       
-      <div class="step-cell passed">
+      <div class="step-cell failed">
         <span>And</span>&nbsp;<span>match response.name == &quot;doggie&quot;</span>
       </div>
     </div>
-    <div class="time-cell passed">16</div>
+    <div class="time-cell failed">18</div>
   </div>
 
    
@@ -365,7 +365,15 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   
 
-     
+  <div class="preformatted" data-parent="1.16">11:33:35.110 classpath:bdd/product/PetStoreAdd-Get.feature:16
+And match response.name == &quot;doggie&quot;
+match failed: EQUALS
+  $ | not equal (STRING:STRING)
+  &#39;prueba&#39;
+  &#39;doggie&#39;
+
+classpath:bdd/product/PetStoreAdd-Get.feature:16
+</div>   
 
   
 
@@ -378,13 +386,13 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   <div class="step-row">
     <div class="step-container" id="1.17">
-      <div class="step-ref passed">17</div>
+      <div class="step-ref skipped">17</div>
       
-      <div class="step-cell passed">
+      <div class="step-cell skipped">
         <span>And</span>&nbsp;<span>match response.status == &quot;available&quot;</span>
       </div>
     </div>
-    <div class="time-cell passed">1</div>
+    <div class="time-cell skipped">0</div>
   </div>
 
    
@@ -412,8 +420,8 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
                 <span></span>
               </div>
             </div>
-            <div class="scenario-time passed">
-              <span>ms:</span>&nbsp;<span>2123</span>
+            <div class="scenario-time failed">
+              <span>ms:</span>&nbsp;<span>1268</span>
             </div>
           </div>
           <div class="step-row">
@@ -464,7 +472,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
         <span>*</span>&nbsp;<span>def body =  read (&#39;classpath:resources/json/auth/bodyAdd1.json&#39;)</span>
       </div>
     </div>
-    <div class="time-cell passed">28</div>
+    <div class="time-cell passed">25</div>
   </div>
 
    
@@ -545,7 +553,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
       <div class="step-ref passed">23</div>
       
       <div class="step-cell passed">
-        <span>Given</span>&nbsp;<span>path &#39;/v2/pet/777&#39;</span>
+        <span>Given</span>&nbsp;<span>path &#39;/v2/pet/7777&#39;</span>
       </div>
     </div>
     <div class="time-cell passed">1</div>
@@ -576,7 +584,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
         <span>When</span>&nbsp;<span>method get</span>
       </div>
     </div>
-    <div class="time-cell passed">2073</div>
+    <div class="time-cell passed">1215</div>
   </div>
 
    
@@ -585,8 +593,8 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   
 
-  <div class="preformatted" data-parent="1.24">23:15:31.001 request:
-1 &gt; GET https://petstore.swagger.io/v2/pet/777
+  <div class="preformatted" data-parent="1.24">11:33:34.252 request:
+1 &gt; GET https://petstore.swagger.io/v2/pet/7777
 1 &gt; Accept: application/json
 1 &gt; &#39;Content-Type&#39;: application/json
 1 &gt; Host: petstore.swagger.io
@@ -595,9 +603,9 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 1 &gt; Accept-Encoding: gzip,deflate
 
 
-23:15:32.785 response time in milliseconds: 1782
+11:33:35.080 response time in milliseconds: 824
 1 &lt; 200
-1 &lt; Date: Wed, 07 May 2025 04:15:31 GMT
+1 &lt; Date: Fri, 26 Sep 2025 16:33:33 GMT
 1 &lt; Content-Type: application/json
 1 &lt; Transfer-Encoding: chunked
 1 &lt; Connection: keep-alive
@@ -605,7 +613,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 1 &lt; Access-Control-Allow-Methods: GET, POST, DELETE, PUT
 1 &lt; Access-Control-Allow-Headers: Content-Type, api_key, Authorization
 1 &lt; Server: Jetty(9.2.9.v20150224)
-{&quot;id&quot;:777,&quot;category&quot;:{&quot;id&quot;:777,&quot;name&quot;:&quot;string&quot;},&quot;name&quot;:&quot;doggie&quot;,&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:777,&quot;name&quot;:&quot;string&quot;}],&quot;status&quot;:&quot;available&quot;}
+{&quot;id&quot;:7777,&quot;category&quot;:{&quot;id&quot;:7777,&quot;name&quot;:&quot;string&quot;},&quot;name&quot;:&quot;prueba&quot;,&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:7777,&quot;name&quot;:&quot;string&quot;}],&quot;status&quot;:&quot;available&quot;}
 
 </div>   
 
@@ -626,7 +634,7 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
         <span>Then</span>&nbsp;<span>status 200</span>
       </div>
     </div>
-    <div class="time-cell passed">5</div>
+    <div class="time-cell passed">8</div>
   </div>
 
    
@@ -648,13 +656,13 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   <div class="step-row">
     <div class="step-container" id="1.26">
-      <div class="step-ref passed">26</div>
+      <div class="step-ref failed">26</div>
       
-      <div class="step-cell passed">
+      <div class="step-cell failed">
         <span>And</span>&nbsp;<span>match response.name == &quot;doggie&quot;</span>
       </div>
     </div>
-    <div class="time-cell passed">16</div>
+    <div class="time-cell failed">18</div>
   </div>
 
    
@@ -663,7 +671,15 @@ posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
 
   
 
-     
+  <div class="preformatted" data-parent="1.26">11:33:35.110 classpath:bdd/product/PetStoreAdd-Get.feature:26
+And match response.name == &quot;doggie&quot;
+match failed: EQUALS
+  $ | not equal (STRING:STRING)
+  &#39;prueba&#39;
+  &#39;doggie&#39;
+
+classpath:bdd/product/PetStoreAdd-Get.feature:26
+</div>   
 
   
 

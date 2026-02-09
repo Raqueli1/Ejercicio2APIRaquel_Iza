@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"src\/test\/java\/bdd\/product\/pet[1.1:25]","start":1746890775668,"end":1746890777334,"title":"src\/test\/java\/bdd\/product\/pet[1.1:25] 10:26:15.668-10:26:17.334 T - Creacion de mascota en el endpoint 'https:\/\/petstore.swagger.io\/"},{"id":2,"group":1,"content":"src\/test\/java\/bdd\/product\/pet[2:27]","start":1746890777347,"end":1746890777687,"title":"src\/test\/java\/bdd\/product\/pet[2:27] 10:26:17.347-10:26:17.687 T - Certificar el servicio consulta con usuario antes creado","className":"failed"},{"id":3,"group":1,"content":"src\/test\/java\/bdd\/product\/pet[3.1:45]","start":1746890777701,"end":1746890778020,"title":"src\/test\/java\/bdd\/product\/pet[3.1:45] 10:26:17.701-10:26:18.020 T - Certificar el servicio update del usuario antes creado.","className":"failed"},{"id":4,"group":1,"content":"src\/test\/java\/bdd\/product\/pet[4:48]","start":1746890778034,"end":1746890778355,"title":"src\/test\/java\/bdd\/product\/pet[4:48] 10:26:18.034-10:26:18.355 T - Certificar el servicio DELETE del usuario antes ACTUALIZADO.","className":"failed"},{"id":5,"group":1,"content":"src\/test\/java\/bdd\/product\/pet[5:54]","start":1746890778361,"end":1746890798760,"title":"src\/test\/java\/bdd\/product\/pet[5:54] 10:26:18.361-10:26:38.760 T - Certificar el servicio consulta del usuario antes eliminado."}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>

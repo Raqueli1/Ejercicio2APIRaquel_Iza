@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"/>
+    <link rel="stylesheet" href="res/bootstrap.min.css" type="text/css"/>
+    <link rel="stylesheet" href="res/karate-report.css" type="text/css"/>
+    <link rel="shortcut icon" href="favicon.ico"/>
+    <script type="text/javascript" src="res/jquery.min.js"></script>
+    <script type="text/javascript" src="res/jquery.tablesorter.min.js"></script>
+    <script type="text/javascript" src="res/jquery-ui.min.js"></script>
+    <script type="text/javascript" src="res/bootstrap.min.js"></script>
+    <script type="text/javascript" src="res/karate-report.js"></script>
+    <script type="text/javascript" src="res/Resemble.js"></script>
+    <script>
+!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="capture identify alias people.set people.set_once set_config register register_once unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled onFeatureFlags".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+posthog.init('phc_M6fKk3dSX9HjglkqPSybauGas45NINb7EgsPGU8N9g1',{
+  api_host:'https://app.posthog.com',
+  persistence:'localStorage',
+  autocapture:false,
+  capture_pageview:false,
+  api_transport:'sendBeacon',
+  loaded: function(posthog) { 
+    posthog.identify("0d880584-9669-483d-8c3f-86a0d706590c",{name:"Rachel"});
+    posthog.capture("report_feature",{karate_version:"1.3.1",karate_meta:null});
+  }
+});
+</script>
+
+    <title>bdd.product.PetStorePut-Get</title>
+  </head>
+  <body>
+    <div id="root-container">
+      <div id="leftnav">
+        
+        <div>
+  <div class="nav-logo">
+    <a href="https://karatelabs.io">
+      <img src="karate-labs-logo-ring.svg" alt="Karate Labs"/>
+    </a>
+    <div class="nav-count">
+      <div id="nav-pass" class="bg-success">2</div>
+      <div id="nav-fail" class="bg-danger">0</div>
+    </div>
+  </div>
+  <div id="nav-env">
+    <div></div>
+  </div>
+  <div id="nav-type">
+    <div>Scenarios</div>
+  </div>
+  <div id="nav-date">
+    <div>2025-09-26 10:13:34 a. m.</div>
+  </div>
+</div>
+
+        <div class="nav-container">
+          <div class="nav-item passed">
+            <a href="#[1.1:17]"><span>[1.1:17]</span> <span>Actualizar el nombre de la mascota y el estatus de la mascota a “sold”.- 2</span></a>
+          </div>
+          <div class="nav-item passed">
+            <a href="#[2.1:25]"><span>[2.1:25]</span> <span>Consultar la mascota modificada por estatus (Búsqueda por estatus)-2</span></a>
+          </div>
+        </div>
+      </div>
+      <div id="content">
+        <div class="page-heading alert alert-primary">
+          <a href="karate-summary.html">Summary</a><span class="feature-label">|</span>
+          <a href="karate-tags.html">Tags</a><span class="feature-label">|</span>
+          <span class="feature-label">Feature:</span>
+          <span class="feature-path">bdd/product/PetStorePut-Get.feature</span><span class="feature-label">|</span>
+          <span class="feature-name">Certificar API &quot;https://petstore.swagger.io/&quot;</span>
+          <span class="feature-description"></span>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[1.1:17]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">Pruebas-ADD-GET</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[1.1:17]</span>
+                <span class="scenario-name">Actualizar el nombre de la mascota y el estatus de la mascota a “sold”.- 2</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>2341</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[1.1:17]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[1.1:17]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url urlBase</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1.1:17]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def body =  read (&#39;classpath:resources/json/auth/bodyAdd2.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">34</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1.1:17]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>header Accept = &quot;application/json&quot;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[1.1:17]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>header &#39;Content-Type&#39; = &quot;application/json&quot;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.12">
+      <div class="step-ref passed">12</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>path  &#39;/v2/pet&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.13">
+      <div class="step-ref passed">13</div>
+      
+      <div class="step-cell passed">
+        <span>And</span>&nbsp;<span>request body</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.14">
+      <div class="step-ref passed">14</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method put</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2270</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="1.14">10:13:32.278 request:
+1 &gt; PUT https://petstore.swagger.io/v2/pet
+1 &gt; Accept: application/json
+1 &gt; &#39;Content-Type&#39;: application/json
+1 &gt; Content-Type: application/json; charset=UTF-8
+1 &gt; Content-Length: 144
+1 &gt; Host: petstore.swagger.io
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.13 (Java/21.0.6)
+1 &gt; Accept-Encoding: gzip,deflate
+{&quot;id&quot;:1234,&quot;category&quot;:{&quot;id&quot;:1234,&quot;name&quot;:&quot;Prueba1&quot;},&quot;name&quot;:&quot;doggie&quot;,&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:1234,&quot;name&quot;:&quot;Prueba1&quot;}],&quot;status&quot;:&quot;sold&quot;}
+
+10:13:34.056 response time in milliseconds: 1778
+1 &lt; 200
+1 &lt; Date: Fri, 26 Sep 2025 15:13:33 GMT
+1 &lt; Content-Type: application/json
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: keep-alive
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 &lt; Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 &lt; Server: Jetty(9.2.9.v20150224)
+{&quot;id&quot;:1234,&quot;category&quot;:{&quot;id&quot;:1234,&quot;name&quot;:&quot;Prueba1&quot;},&quot;name&quot;:&quot;doggie&quot;,&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:1234,&quot;name&quot;:&quot;Prueba1&quot;}],&quot;status&quot;:&quot;sold&quot;}
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.15">
+      <div class="step-ref passed">15</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">32</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+        <div class="scenario">
+          <div class="scenario-heading" id="[2.1:25]">
+            <div class="heading-container">
+              <div class="scenario-tags">
+                <a class="badge badge-primary" href="karate-tags.html">Pruebas-ADD-GET</a>
+              </div>
+              <div class="scenario-keyword">
+                Scenario: <span>[2.1:25]</span>
+                <span class="scenario-name">Consultar la mascota modificada por estatus (Búsqueda por estatus)-2</span>
+                <span></span>
+              </div>
+            </div>
+            <div class="scenario-time passed">
+              <span>ms:</span>&nbsp;<span>2361</span>
+            </div>
+          </div>
+          <div class="step-row">
+            <div class="step-container" id="[2.1:25]bg">
+              <div class="step-ref bg-step">&gt;&gt;</div>
+              <div class="step-cell passed">Background:</div>
+            </div>
+            <div class="time-cell passed"></div>
+          </div>
+          <div data-parent="[2.1:25]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.5">
+      <div class="step-ref bg-step">5</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>url urlBase</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2.1:25]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.6">
+      <div class="step-ref bg-step">6</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>def body =  read (&#39;classpath:resources/json/auth/bodyAdd2.json&#39;)</span>
+      </div>
+    </div>
+    <div class="time-cell passed">34</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2.1:25]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.7">
+      <div class="step-ref bg-step">7</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>header Accept = &quot;application/json&quot;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div data-parent="[2.1:25]bg"><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.8">
+      <div class="step-ref bg-step">8</div>
+      
+      <div class="step-cell passed">
+        <span>*</span>&nbsp;<span>header &#39;Content-Type&#39; = &quot;application/json&quot;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.21">
+      <div class="step-ref passed">21</div>
+      
+      <div class="step-cell passed">
+        <span>Given</span>&nbsp;<span>url &#39;https://petstore.swagger.io/v2/pet/findByStatus?status=sold&#39;</span>
+      </div>
+    </div>
+    <div class="time-cell passed">1</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.22">
+      <div class="step-ref passed">22</div>
+      
+      <div class="step-cell passed">
+        <span>When</span>&nbsp;<span>method get</span>
+      </div>
+    </div>
+    <div class="time-cell passed">2324</div>
+  </div>
+
+   
+  
+  
+
+  
+
+  <div class="preformatted" data-parent="1.22">10:13:32.278 request:
+1 &gt; GET https://petstore.swagger.io/v2/pet/findByStatus?status=sold
+1 &gt; Accept: application/json
+1 &gt; &#39;Content-Type&#39;: application/json
+1 &gt; Host: petstore.swagger.io
+1 &gt; Connection: Keep-Alive
+1 &gt; User-Agent: Apache-HttpClient/4.5.13 (Java/21.0.6)
+1 &gt; Accept-Encoding: gzip,deflate
+
+
+10:13:34.112 response time in milliseconds: 1825
+1 &lt; 200
+1 &lt; Date: Fri, 26 Sep 2025 15:13:33 GMT
+1 &lt; Content-Type: application/json
+1 &lt; Transfer-Encoding: chunked
+1 &lt; Connection: keep-alive
+1 &lt; Access-Control-Allow-Origin: *
+1 &lt; Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 &lt; Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 &lt; Server: Jetty(9.2.9.v20150224)
+[{&quot;id&quot;:9876543210,&quot;name&quot;:&quot;test-update-qa-dog&quot;,&quot;photoUrls&quot;:[&quot;https://example.com/pet.jpg&quot;],&quot;tags&quot;:[],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:111111,&quot;category&quot;:{&quot;id&quot;:11111,&quot;name&quot;:&quot;string&quot;},&quot;name&quot;:&quot;NewName&quot;,&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:111,&quot;name&quot;:&quot;string&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:13,&quot;category&quot;:{&quot;id&quot;:0,&quot;name&quot;:&quot;cats&quot;},&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:0,&quot;name&quot;:&quot;string&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:81,&quot;category&quot;:{&quot;id&quot;:189,&quot;name&quot;:&quot;sint in d&quot;},&quot;name&quot;:&quot;doggie&quot;,&quot;photoUrls&quot;:[&quot;in qui&quot;,&quot;dolore nisi ad enim ut&quot;],&quot;tags&quot;:[{&quot;id&quot;:8488,&quot;name&quot;:&quot;anim occaecat sed irure&quot;},{&quot;id&quot;:80014622,&quot;name&quot;:&quot;ut enim aute officia&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:987654322,&quot;name&quot;:&quot;UpdatedName&quot;,&quot;photoUrls&quot;:[&quot;https://example.com/updated.png&quot;],&quot;tags&quot;:[],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:6271,&quot;category&quot;:{&quot;id&quot;:6272,&quot;name&quot;:&quot;cat_tecmvx&quot;},&quot;name&quot;:&quot;pet_3bhl2h_sold&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:2603,&quot;category&quot;:{&quot;id&quot;:2604,&quot;name&quot;:&quot;cat_cysgky&quot;},&quot;name&quot;:&quot;pet_8vdq57_sold&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:9324,&quot;category&quot;:{&quot;id&quot;:9325,&quot;name&quot;:&quot;cat_2c0t9b&quot;},&quot;name&quot;:&quot;pet_s6if8d_sold&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:4875,&quot;category&quot;:{&quot;id&quot;:4876,&quot;name&quot;:&quot;cat_kn4wco&quot;},&quot;name&quot;:&quot;pet_jvcb8d_sold&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:5689,&quot;category&quot;:{&quot;id&quot;:5690,&quot;name&quot;:&quot;cat_78c627&quot;},&quot;name&quot;:&quot;pet_4ltzx8_sold&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:567890,&quot;category&quot;:{&quot;id&quot;:4,&quot;name&quot;:&quot;Reptiles&quot;},&quot;name&quot;:&quot;Shadow&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[{&quot;id&quot;:4,&quot;name&quot;:&quot;quiet&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:6874,&quot;category&quot;:{&quot;id&quot;:734,&quot;name&quot;:&quot;Rodent&quot;},&quot;name&quot;:&quot;Wallin&quot;,&quot;photoUrls&quot;:[&quot;randomurls.com&quot;],&quot;tags&quot;:[{&quot;id&quot;:204,&quot;name&quot;:&quot;Wallin&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:5575,&quot;category&quot;:{&quot;id&quot;:826,&quot;name&quot;:&quot;Dog&quot;},&quot;name&quot;:&quot;Bechtel&quot;,&quot;photoUrls&quot;:[&quot;randomurls.com&quot;],&quot;tags&quot;:[{&quot;id&quot;:778,&quot;name&quot;:&quot;Bechtel&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:1234,&quot;category&quot;:{&quot;id&quot;:1234,&quot;name&quot;:&quot;Prueba1&quot;},&quot;name&quot;:&quot;doggie&quot;,&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:1234,&quot;name&quot;:&quot;Prueba1&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:1795667,&quot;category&quot;:{&quot;id&quot;:460,&quot;name&quot;:&quot;Rodent&quot;},&quot;name&quot;:&quot;Peters&quot;,&quot;photoUrls&quot;:[&quot;randomurls.com&quot;],&quot;tags&quot;:[{&quot;id&quot;:226,&quot;name&quot;:&quot;Peters&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:1101414,&quot;category&quot;:{&quot;id&quot;:981,&quot;name&quot;:&quot;Cat&quot;},&quot;name&quot;:&quot;Lee&quot;,&quot;photoUrls&quot;:[&quot;randomurls.com&quot;],&quot;tags&quot;:[{&quot;id&quot;:221,&quot;name&quot;:&quot;Lee&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:2025,&quot;name&quot;:&quot;puffman&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:65465013,&quot;category&quot;:{&quot;id&quot;:27559527,&quot;name&quot;:&quot;elit tempor&quot;},&quot;name&quot;:&quot;doggie&quot;,&quot;photoUrls&quot;:[&quot;dolor laboris eiusmod&quot;,&quot;dolor &quot;],&quot;tags&quot;:[{&quot;id&quot;:-62532342,&quot;name&quot;:&quot;ullamco esse deserunt&quot;},{&quot;id&quot;:-45299952,&quot;name&quot;:&quot;ulla&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:153,&quot;category&quot;:{&quot;id&quot;:2,&quot;name&quot;:&quot;Cats&quot;},&quot;name&quot;:&quot;Kitty&quot;,&quot;photoUrls&quot;:[&quot;http://photo.com/cat&quot;],&quot;tags&quot;:[{&quot;id&quot;:201,&quot;name&quot;:&quot;Persian&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:12605,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Dog&quot;},&quot;name&quot;:&quot;SpecialPet12605&quot;,&quot;photoUrls&quot;:[&quot;http://example.com&quot;],&quot;tags&quot;:[{&quot;id&quot;:12605,&quot;name&quot;:&quot;SpecialPet12605&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:3838,&quot;category&quot;:{&quot;id&quot;:3839,&quot;name&quot;:&quot;cat_8zy6lz&quot;},&quot;name&quot;:&quot;pet_0hi3cf_sold&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:999,&quot;name&quot;:&quot;SolovinoUP&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:19467,&quot;name&quot;:&quot;Sharik&quot;,&quot;photoUrls&quot;:[&quot;https://petstore3.swagger.io/resources/photos/623389095.jpg&quot;],&quot;tags&quot;:[],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:92896,&quot;name&quot;:&quot;Original_92896&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:511,&quot;category&quot;:{&quot;id&quot;:704,&quot;name&quot;:&quot;hotel&quot;},&quot;name&quot;:&quot;Lopik&quot;,&quot;photoUrls&quot;:[&quot;https://dummyimage.com/244x389&quot;],&quot;tags&quot;:[{&quot;id&quot;:49,&quot;name&quot;:&quot;call&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:367,&quot;category&quot;:{&quot;id&quot;:927,&quot;name&quot;:&quot;speech&quot;},&quot;name&quot;:&quot;Lopik&quot;,&quot;photoUrls&quot;:[&quot;https://picsum.photos/854/500&quot;],&quot;tags&quot;:[{&quot;id&quot;:173,&quot;name&quot;:&quot;offer&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:496,&quot;category&quot;:{&quot;id&quot;:979,&quot;name&quot;:&quot;start&quot;},&quot;name&quot;:&quot;Lopik&quot;,&quot;photoUrls&quot;:[&quot;https://dummyimage.com/393x526&quot;],&quot;tags&quot;:[{&quot;id&quot;:410,&quot;name&quot;:&quot;more&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:773,&quot;category&quot;:{&quot;id&quot;:611,&quot;name&quot;:&quot;set&quot;},&quot;name&quot;:&quot;Lopik&quot;,&quot;photoUrls&quot;:[&quot;https://dummyimage.com/555x387&quot;],&quot;tags&quot;:[{&quot;id&quot;:989,&quot;name&quot;:&quot;store&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:192,&quot;category&quot;:{&quot;id&quot;:192,&quot;name&quot;:&quot;西伯利亚雪橇犬&quot;},&quot;name&quot;:&quot;二哈2&quot;,&quot;photoUrls&quot;:[&quot;localhost:8080/image&quot;],&quot;tags&quot;:[{&quot;id&quot;:0,&quot;name&quot;:&quot;可爱&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:705457,&quot;category&quot;:{&quot;id&quot;:208584,&quot;name&quot;:&quot;nqnwpx&quot;},&quot;name&quot;:&quot;bsikkmfr&quot;,&quot;photoUrls&quot;:[&quot;https://example.com/photo/705457.jpg&quot;],&quot;tags&quot;:[{&quot;id&quot;:303025,&quot;name&quot;:&quot;ntmm&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:38,&quot;category&quot;:{&quot;id&quot;:38,&quot;name&quot;:&quot;string&quot;},&quot;name&quot;:&quot;xd&quot;,&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:38,&quot;name&quot;:&quot;string&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:667,&quot;category&quot;:{&quot;id&quot;:667,&quot;name&quot;:&quot;string&quot;},&quot;name&quot;:&quot;doggie&quot;,&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:667,&quot;name&quot;:&quot;string&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:71653755,&quot;category&quot;:{&quot;id&quot;:666,&quot;name&quot;:&quot;dogs&quot;},&quot;name&quot;:&quot;fixi&quot;,&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:8,&quot;name&quot;:&quot;dog&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:770189,&quot;category&quot;:{&quot;id&quot;:97362,&quot;name&quot;:&quot;HnyyZEkV&quot;},&quot;name&quot;:&quot;doggie&quot;,&quot;photoUrls&quot;:[&quot;uAZpxa&quot;],&quot;tags&quot;:[{&quot;id&quot;:211602,&quot;name&quot;:&quot;OLMjLjfa&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:23948,&quot;category&quot;:{&quot;id&quot;:786280,&quot;name&quot;:&quot;FkYDyOti&quot;},&quot;name&quot;:&quot;doggie&quot;,&quot;photoUrls&quot;:[&quot;WFoMWK&quot;],&quot;tags&quot;:[{&quot;id&quot;:689279,&quot;name&quot;:&quot;IFPbroHV&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:9545,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Pudel&quot;},&quot;name&quot;:&quot;test Pudel&quot;,&quot;photoUrls&quot;:[&quot;https://petstore.swagger.io/pet.png&quot;,&quot;https://petstore.swagger.io/pet2.png&quot;],&quot;tags&quot;:[{&quot;id&quot;:1,&quot;name&quot;:&quot;tag1&quot;},{&quot;id&quot;:2,&quot;name&quot;:&quot;tag2&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:21212,&quot;category&quot;:{&quot;id&quot;:203,&quot;name&quot;:&quot;lizards&quot;},&quot;name&quot;:&quot;Adi&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:3209302939,&quot;category&quot;:{&quot;id&quot;:1,&quot;name&quot;:&quot;Cachorro-vira-lata&quot;},&quot;name&quot;:&quot;dogLuu&quot;,&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:20042022,&quot;name&quot;:&quot;data/update&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:707,&quot;category&quot;:{&quot;id&quot;:148,&quot;name&quot;:&quot;thank&quot;},&quot;name&quot;:&quot;Alfred&quot;,&quot;photoUrls&quot;:[&quot;https://placekitten.com/496/858&quot;],&quot;tags&quot;:[{&quot;id&quot;:1000,&quot;name&quot;:&quot;environment&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:680,&quot;category&quot;:{&quot;id&quot;:329,&quot;name&quot;:&quot;job&quot;},&quot;name&quot;:&quot;Lopik&quot;,&quot;photoUrls&quot;:[&quot;https://placekitten.com/43/613&quot;],&quot;tags&quot;:[{&quot;id&quot;:968,&quot;name&quot;:&quot;strong&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:234234234,&quot;category&quot;:{&quot;id&quot;:888888,&quot;name&quot;:&quot;HYHYH&quot;},&quot;name&quot;:&quot;MISTER CHZILONY&quot;,&quot;photoUrls&quot;:[&quot;&quot;,&quot;&quot;],&quot;tags&quot;:[{&quot;id&quot;:467567457,&quot;name&quot;:&quot;&lt;string&gt;&quot;},{&quot;id&quot;:3333333,&quot;name&quot;:&quot;BUBU&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:90811607,&quot;category&quot;:{&quot;id&quot;:1946690158,&quot;name&quot;:&quot;through&quot;},&quot;name&quot;:&quot;Alfred&quot;,&quot;photoUrls&quot;:[&quot;https://placekitten.com/149/422&quot;],&quot;tags&quot;:[{&quot;id&quot;:1153960438,&quot;name&quot;:&quot;but&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:652,&quot;name&quot;:&quot;m7aiC4kwGH92U&quot;,&quot;photoUrls&quot;:[&quot;OL&quot;],&quot;tags&quot;:[{&quot;id&quot;:63,&quot;name&quot;:&quot;FfDZkfvuEL8wQp0&quot;},{&quot;id&quot;:0},{&quot;id&quot;:942836785,&quot;name&quot;:&quot;&quot;},{&quot;id&quot;:0,&quot;name&quot;:&quot;quYDgYxB&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:158930337,&quot;category&quot;:{&quot;id&quot;:669617067,&quot;name&quot;:&quot;attention&quot;},&quot;name&quot;:&quot;Alfred&quot;,&quot;photoUrls&quot;:[&quot;https://placekitten.com/379/886&quot;],&quot;tags&quot;:[{&quot;id&quot;:1632292449,&quot;name&quot;:&quot;win&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:700832071,&quot;category&quot;:{&quot;id&quot;:1731988734,&quot;name&quot;:&quot;mention&quot;},&quot;name&quot;:&quot;Alfredicus&quot;,&quot;photoUrls&quot;:[&quot;https://placekitten.com/242/956&quot;],&quot;tags&quot;:[{&quot;id&quot;:1700656006,&quot;name&quot;:&quot;place&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:1590689733,&quot;category&quot;:{&quot;id&quot;:1302091870,&quot;name&quot;:&quot;dMDBHjohY&quot;},&quot;name&quot;:&quot;a&quot;,&quot;photoUrls&quot;:[&quot;IuwoaUCv&quot;],&quot;tags&quot;:[{&quot;id&quot;:1515760044,&quot;name&quot;:&quot;ySj&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:88888,&quot;category&quot;:{&quot;id&quot;:111111,&quot;name&quot;:&quot;&quot;},&quot;name&quot;:&quot;Totto&quot;,&quot;photoUrls&quot;:[&quot;&quot;,&quot;&quot;],&quot;tags&quot;:[{&quot;id&quot;:88,&quot;name&quot;:&quot;d&quot;},{&quot;id&quot;:888,&quot;name&quot;:&quot;f&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:81589,&quot;category&quot;:{&quot;id&quot;:593,&quot;name&quot;:&quot;DogCategory&quot;},&quot;name&quot;:&quot;Sold_Pet_79&quot;,&quot;photoUrls&quot;:[&quot;http://example.com/photo.jpg&quot;],&quot;tags&quot;:[{&quot;id&quot;:573,&quot;name&quot;:&quot;Friendly&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:69802,&quot;category&quot;:{&quot;id&quot;:573,&quot;name&quot;:&quot;DogCategory&quot;},&quot;name&quot;:&quot;Sold_Pet_18&quot;,&quot;photoUrls&quot;:[&quot;http://example.com/photo.jpg&quot;],&quot;tags&quot;:[{&quot;id&quot;:138,&quot;name&quot;:&quot;Friendly&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:13301,&quot;category&quot;:{&quot;id&quot;:719,&quot;name&quot;:&quot;DogCategory&quot;},&quot;name&quot;:&quot;Sold_Pet_76&quot;,&quot;photoUrls&quot;:[&quot;http://example.com/photo.jpg&quot;],&quot;tags&quot;:[{&quot;id&quot;:180,&quot;name&quot;:&quot;Friendly&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:922337207885472610,&quot;category&quot;:{&quot;id&quot;:2,&quot;name&quot;:&quot;cat&quot;},&quot;name&quot;:&quot;Sara Parker&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:1500000030,&quot;name&quot;:&quot;TestPet_1500000030_Updated&quot;,&quot;photoUrls&quot;:[],&quot;tags&quot;:[],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:200001,&quot;category&quot;:{&quot;id&quot;:10,&quot;name&quot;:&quot;Dogs&quot;},&quot;name&quot;:&quot;Max_formDD&quot;,&quot;photoUrls&quot;:[&quot;http://example.com/max.jpg&quot;],&quot;tags&quot;:[{&quot;id&quot;:101,&quot;name&quot;:&quot;Playful&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:459583,&quot;category&quot;:{&quot;id&quot;:90,&quot;name&quot;:&quot;minnow&quot;},&quot;name&quot;:&quot;Carrie_formUpdate&quot;,&quot;photoUrls&quot;:[&quot;https://example.com/Carrie.jpg&quot;],&quot;tags&quot;:[{&quot;id&quot;:65,&quot;name&quot;:&quot;cyan&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:9223372036854753402,&quot;category&quot;:{&quot;id&quot;:0,&quot;name&quot;:&quot;test&quot;},&quot;name&quot;:&quot;cattie&quot;,&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:0,&quot;name&quot;:&quot;cat&quot;}],&quot;status&quot;:&quot;sold&quot;},{&quot;id&quot;:111,&quot;category&quot;:{&quot;id&quot;:0,&quot;name&quot;:&quot;test&quot;},&quot;name&quot;:&quot;cattie&quot;,&quot;photoUrls&quot;:[&quot;string&quot;],&quot;tags&quot;:[{&quot;id&quot;:0,&quot;name&quot;:&quot;cat&quot;}],&quot;status&quot;:&quot;sold&quot;}]
+
+</div>   
+
+  
+
+</div>
+</div>
+          <div><div>
+  
+
+  
+
+  <div class="step-row">
+    <div class="step-container" id="1.23">
+      <div class="step-ref passed">23</div>
+      
+      <div class="step-cell passed">
+        <span>Then</span>&nbsp;<span>status 200</span>
+      </div>
+    </div>
+    <div class="time-cell passed">0</div>
+  </div>
+
+   
+  
+  
+
+  
+
+     
+
+  
+
+</div>
+</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
+
